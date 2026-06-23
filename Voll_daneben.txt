@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voll daneben – Sommer Edition</title>
+<style>
+body{
+margin:0;
+font-family:system-ui,sans-serif;
+min-height:100vh;
+display:flex;
+justify-content:center;
+background:
+linear-gradient(#7dd3fc 0%, #38bdf8 45%, #22c55e00 45%),
+linear-gradient(#fef3c7 70%, #fde68a 100%);
+color:#0f172a;
+}
+.wrap{
+width:100%;
+max-width:520px;
+padding:24px;
+}
+.hero{
+text-align:center;
+margin-top:20px;
+}
+.card{
+margin-top:24px;
+background:rgba(255,255,255,.75);
+backdrop-filter:blur(8px);
+border-radius:28px;
+padding:32px;
+box-shadow:0 12px 30px rgba(0,0,0,.15);
+text-align:center;
+}
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:16px;
+background:#06b6d4;
+color:white;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+}
+.wave{
+font-size:3rem;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero">
+<div class="wave">🌴 ☀️ 🌊</div>
+<h1>Voll daneben</h1>
+<p>Sommerliche Strand-Edition</p>
+</div>
+
+<div class="card">
+<h2>🏖️ Bereit für die nächste Runde?</h2>
+<p>Türkises Meer, warmer Sand und ein geheimer Imposter.</p>
+<button>Spiel starten</button>
+</div>
+</div>
+</body>
+</html>
